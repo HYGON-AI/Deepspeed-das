@@ -5,20 +5,20 @@ on:
   push:
     branches:
       - v0.19.7-dev
-    workflow_dispatch:
-        inputs:     
-            torch-version:
-                description: 'Torch version to test'
-                required: false
-                default: '2.13.0'
-            image:
-                description: 'docker image'
-                required: false
-                default: ''
-            dtk_tag:
-                description: 'dtk tag'
-                required: false
-                default: ''
+  workflow_dispatch:
+    inputs:
+      torch-version:
+        description: 'Torch version to test'
+        required: false
+        default: '2.13.0'
+      image:
+        description: 'docker image'
+        required: false
+        default: ''
+      dtk_tag:
+        description: 'dtk tag'
+        required: false
+        default: ''
 
 permissions:
   contents: read
