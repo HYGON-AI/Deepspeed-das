@@ -41,8 +41,6 @@ check_aicc() {
 
 install_dependencies(){
     echo "install env"
-    wget http://42.228.13.241:18000/customized/amdsmi/amdsmi-24.5.3%2B02cbffb.dirty-py3-none-any.whl -O amdsmi-24.5.3%2B02cbffb.dirty-py3-none-any.whl
-    pip install amdsmi-24.5.3%2B02cbffb.dirty-py3-none-any.whl
     pip install scipy==1.14.1
     pip install cupy
     pip install pytest-timeout -i https://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn
